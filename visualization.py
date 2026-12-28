@@ -1,4 +1,6 @@
 """Animation and plots for simulation results."""
+from typing import Any, Dict
+import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
